@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Feedback</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.page-header{
+    background:linear-gradient(135deg,#4e54c8,#8f94fb);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.contact-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 12px rgba(0,0,0,0.15);
+}
+
+label{
+    font-weight:bold;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#4e54c8;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#363cc5;
+}
+
+.info{
+    margin-top:30px;
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+}
+
+.clock{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    margin:30px 0;
+    color:#4e54c8;
+}
+
+.summary{
+    margin-top:30px;
+    background:#eef3ff;
+    padding:20px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">Internet Evolution</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="technologies.html">Technologies</a></li>
+        <li><a href="future.html">Future</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="page-header">
+    <h1>Contact & Feedback</h1>
+    <p>Thank you for visiting this exhibition project</p>
+</section>
+
+<div class="container">
+
+    <div class="clock" id="clock">
+        Loading Time...
+    </div>
+
+    <div class="contact-box">
+
+        <h2>Feedback Form</h2>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Your Feedback</label>
+            <textarea rows="5" placeholder="Write your feedback here"></textarea>
+
+            <button type="submit">
+                Submit Feedback
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="info">
+
+        <h2>Project Information</h2>
+
+        <p><strong>Project Title:</strong> Evolution of the Internet</p>
+
+        <p><strong>Student:</strong> Bhavyam</p>
+
+        <p><strong>Class:</strong> XII</p>
+
+        <p><strong>Subject:</strong> Computer Science / Informatics Practices</p>
+
+    </div>
+
+    <div class="summary">
+
+        <h2>Project Summary</h2>
+
+        <p>
+            This project explains the history, development,
+            technologies and future of the Internet.
+            It demonstrates the use of HTML, CSS and JavaScript
+            while presenting educational information in an
+            attractive and interactive format.
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    Created by Bhavyam | Class 12 Exhibition Project 2026
+</footer>
+
+<script>
+
+function updateClock(){
+
+    const now = new Date();
+
+    document.getElementById("clock").innerHTML =
+    now.toLocaleTimeString();
+
+}
+
+setInterval(updateClock,1000);
+
+updateClock();
+
+</script>
+
+</body>
+</html>
